@@ -1,0 +1,3 @@
+Junior AI Engineer at Example Labs (fictional). 0-2 years experience.
+Must have: Python, REST APIs, Git, experience calling LLM APIs.
+Nice to have: RAG, Docker.
